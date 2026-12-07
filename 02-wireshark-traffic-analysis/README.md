@@ -119,3 +119,33 @@ Key lessons:
 Based on practical exercises completed during Certificate IV in Cyber Security studies.
 
 This portfolio report is a sanitised, independently written summary of the lab work.
+
+
+## Practical Lab Screenshots
+
+The following screenshots demonstrate my hands-on experience analysing network traffic using Wireshark.
+
+### 1. Telnet Packet Analysis
+![Telnet Traffic](01-telnet-packet-list.webp)
+
+### 2. Telnet Session Analysis
+![Telnet Session](02-telnet-session.webp)
+
+### 3. Network Commands
+![Network Commands](03-terminal-ping-and-commands.webp)
+
+### 4. TCP Stream Analysis
+![TCP Stream](04-tcp-stream-analysis.webp)
+
+### 5. HTTP Traffic Analysis
+![HTTP Analysis](05-http-request-response.webp)
+
+### 6. TLS Traffic Analysis
+![TLS Analysis](06-tls-packet-analysis.webp)
+
+### 7. Encrypted TCP Stream
+![Encrypted TCP](07-encrypted-tcp-stream.webp)
+
+### 8. QUIC Traffic Analysis
+![QUIC Analysis](08-quic-packet-analysis.webp)
+
