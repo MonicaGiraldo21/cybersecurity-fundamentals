@@ -1,0 +1,35 @@
+# 🔥 Linux Firewalls and Cisco Access Control Lists
+
+I completed this lab as part of my Certificate IV in Cyber Security at North Metropolitan TAFE. I worked with two types of traffic filtering: a host firewall on a CentOS 8 virtual machine and an extended access control list (ACL) on a Cisco router in Packet Tracer.
+
+## 🐧 CentOS 8 — Controlling SSH Access
+
+I used a CentOS 8 virtual machine with a bridged network adapter and tested remote access from another lab machine using PuTTY. I used `firewall-cmd --list-all` to inspect the firewall zone and its allowed services, and `systemctl status sshd` to check whether the SSH service was running.
+
+The lab compared three firewall states:
+
+1. **SSH allowed by service name.** The firewall permits new SSH connections over TCP port 22.
+
+
+
+2. **SSH removed from the allowed services.** New SSH connections are blocked even while `sshd` is running.
+3. **TCP port 22 allowed explicitly.** The firewall permits SSH traffic again through a port rule.
+
+This exercise showed why checking the service and checking the firewall are separate troubleshooting steps. A service can be listening while the firewall blocks incoming connections.
+
+## 🌐 Cisco Packet Tracer — Filtering HTTP Traffic
+
+I configured an extended ACL on a Cisco router to block HTTP traffic from the client subnet to the lab web server. The deny entry matched the source subnet, the destination server, and TCP destination port 80. A broader permit entry followed it to allow other IP traffic.
+
+Cisco IOS applies the first matching ACL entry. The HTTP deny entry had to come before the broader permit entry so it could match the intended traffic.
+
+## 🧪 Verification Plan
+
+- **CentOS:** Attempt a new PuTTY connection after each firewall change. Compare the connection result with the status of `sshd`.
+- **Cisco ACL:** Confirm that the website is reachable before applying the ACL. After applying it, repeat the browser test and ping the server. The expected result is that HTTP fails while the server still responds to ICMP.
+
+## 💡 What I Learned
+
+When troubleshooting access, I check three things: whether the host is reachable, whether the service is running, and whether the firewall permits the service’s protocol and port. Each check answers a different question about where the connection could be failing.
+
+[← Back to Cybersecurity Fundamentals](../README.md)
