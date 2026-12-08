@@ -53,6 +53,7 @@ Topics:
 3. [IPv4 and IPv6 Troubleshooting](https://github.com/MonicaGiraldo21/cybersecurity-fundamentals/tree/main/03-packet-tracer-troubleshooting)
 4. [Linux Firewalls and Cisco ACLs](https://github.com/MonicaGiraldo21/cybersecurity-fundamentals/tree/main/04-firewalls-and-access-control)
 5. [Dual-Stack Cisco Network](https://github.com/MonicaGiraldo21/cybersecurity-fundamentals/tree/main/05-dual-stack-cisco-network)
+6. [NAT and Port Address Translation](https://github.com/MonicaGiraldo21/cybersecurity-fundamentals/tree/main/06-nat-and-pat)
 
 ## 📚 Learning Resources
 
