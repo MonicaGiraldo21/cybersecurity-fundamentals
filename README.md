@@ -47,7 +47,12 @@ Topics:
 
 ## 🧪 Practical Labs
 
-I will use this section to document hands-on exercises, experiments, and technical projects.
+
+1. [Cybersecurity Fundamentals](https://github.com/MonicaGiraldo21/cybersecurity-fundamentals/tree/main/01-cybersecurity-fundamentals)
+2. [Wireshark Traffic Analysis](https://github.com/MonicaGiraldo21/cybersecurity-fundamentals/tree/main/02-wireshark-traffic-analysis)
+3. [IPv4 and IPv6 Troubleshooting](https://github.com/MonicaGiraldo21/cybersecurity-fundamentals/tree/main/03-packet-tracer-troubleshooting)
+4. [Linux Firewalls and Cisco ACLs](https://github.com/MonicaGiraldo21/cybersecurity-fundamentals/tree/main/04-firewalls-and-access-control)
+5. [Dual-Stack Cisco Network](https://github.com/MonicaGiraldo21/cybersecurity-fundamentals/tree/main/05-dual-stack-cisco-network)
 
 ## 📚 Learning Resources
 
