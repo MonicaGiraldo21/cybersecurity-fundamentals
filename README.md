@@ -54,6 +54,7 @@ Topics:
 4. [Linux Firewalls and Cisco ACLs](https://github.com/MonicaGiraldo21/cybersecurity-fundamentals/tree/main/04-firewalls-and-access-control)
 5. [Dual-Stack Cisco Network](https://github.com/MonicaGiraldo21/cybersecurity-fundamentals/tree/main/05-dual-stack-cisco-network)
 6. [NAT and Port Address Translation](https://github.com/MonicaGiraldo21/cybersecurity-fundamentals/tree/main/06-nat-and-pat)
+7. [Windows Server Backup, Recovery and Group Policy](https://github.com/MonicaGiraldo21/cybersecurity-fundamentals/tree/main/07-windows-server-backup-and-group-policy)
 
 ## 📚 Learning Resources
 
