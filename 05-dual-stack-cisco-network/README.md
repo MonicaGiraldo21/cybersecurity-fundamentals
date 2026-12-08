@@ -33,6 +33,10 @@ The recorded tests passed for both protocols, confirming that the tested endpoin
 <img width="402" height="167" alt="image" src="https://github.com/user-attachments/assets/18230817-762e-4e13-8d77-37adaf2ada70" />
 
 <img width="394" height="126" alt="image" src="https://github.com/user-attachments/assets/38b97e4d-3ad0-45c8-97ef-6f527615f498" />
+<img width="548" height="484" alt="image" src="https://github.com/user-attachments/assets/9b179604-5094-4c89-8edf-da5681a00cd4" />
+<img width="532" height="290" alt="image" src="https://github.com/user-attachments/assets/98d1dbde-a4e1-4009-8484-5df1118eb351" />
+
+
 
 
 
